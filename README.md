@@ -25,9 +25,12 @@ Open the file on your Android phone and tap **Install**. If your phone asks, all
 - A checkpoint halfway through each stage saves your progress.
 - Your furthest stage and best score are saved, so **Continue** picks up where you left off.
 
-## Worlds
+## Worlds, hazards & music
 
-The game cycles through six worlds: Green Hills, Sunny Desert, Frozen Peaks, Lava Caverns, Candy Land and Starry Night. New hazards appear as you go: floating platforms, pillars, moving platforms, spikes, elevator lifts and flying enemies.
+- **Long stages** that keep growing: about 300 tiles at stage 1, up to 900 tiles later on. Each stage has **two checkpoints** and a progress bar.
+- **Six worlds** in rotation: Green Hills, Sunny Desert, Frozen Peaks, Lava Caverns, Candy Land and Starry Night. Each has animated water or lava, weather particles (snow, embers, leaves, fireflies) and a sun or moon.
+- **The danger ramps up** stage by stage: crumbling floors (stage 3), hopping enemies (3), spinning fire bars (4), flying enemies (4), cannons (5), lava fireballs leaping from pits (6), slamming crushers (7) and saw blades (8). From stage 10, "gauntlet" sections combine several hazards.
+- **A unique song for every stage.** Music is generated from the stage number, with its own key, scale, tempo, chord progression, melody, bass style, arpeggios and drum groove. Stage 7 always plays its own tune.
 
 ## How the build works
 
